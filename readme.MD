@@ -1,5 +1,7 @@
 # 📱 React Native Calling App UI
 
+📦 **[Download APK](https://drive.google.com/file/d/1IPBaV8hQGkvZVlEuhRK1rk1Qsb8glle4/view?usp=sharing)**
+
 <p align="center">
   <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native">
   <img src="https://img.shields.io/badge/Redux%20Toolkit-593D88?style=for-the-badge&logo=redux&logoColor=white" alt="Redux">
@@ -164,7 +166,3 @@ expo start
 If you like this project, please consider giving it a **⭐ on GitHub** — it helps others discover it!
 
 ---
-
-## 📱 Download APK
-
-You can download the latest Android APK here: [React Native Calling App APK](https://drive.google.com/file/d/1IPBaV8hQGkvZVlEuhRK1rk1Qsb8glle4/view?usp=sharing)
